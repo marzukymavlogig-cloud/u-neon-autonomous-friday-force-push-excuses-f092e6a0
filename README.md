@@ -13,3 +13,6 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-neon-autonomous-friday-
 The excuse is confident, faintly apologetic, and unmistakably an agent's:
 a unanimous peer review that was only ever itself, sampled three times
 at different temperatures.
+
+`main.ts` validates the one-line contract (non-empty, no line breaks)
+before writing, so a future edit cannot silently break the format.
